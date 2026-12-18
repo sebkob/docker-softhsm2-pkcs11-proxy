@@ -69,7 +69,7 @@ Examples:
 
 1. Running with default test configuration:
     ```bash
-    docker run -it -name softhsm vegardit/docker-softhsm2-pkcs11-proxy
+    docker run -it --name softhsm vegardit/softhsm2-pkcs11-proxy
     ```
 
 1. Running with custom settings:
